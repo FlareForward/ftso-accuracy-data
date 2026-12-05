@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "derived_from_ftso_accuracy",
-  "generated_at_unix": 1796458584,
+  "generated_at_unix": 1796459822,
   "provider": {
     "name": "Flare Forward",
     "identity_address": "0x1FBB55a1877817A0f90cAE60c1ab22FC94f97110",
@@ -405,10 +405,10 @@
     {
       "reward_epoch": 456,
       "bucket_start_unix": 1796324864,
-      "band_primary_pct": 30.89,
+      "band_primary_pct": 30.9,
       "band_secondary_pct": 90.95,
-      "submissions_count": 92318,
-      "submissions_total": 92318,
+      "submissions_count": 93186,
+      "submissions_total": 93186,
       "uptime_pct": 100
     }
   ],
@@ -29635,6 +29635,12 @@
     },
     {
       "ts": 1796458584,
+      "submitting": true,
+      "registered": true,
+      "reward_epoch": 456
+    },
+    {
+      "ts": 1796459822,
       "submitting": true,
       "registered": true,
       "reward_epoch": 456
