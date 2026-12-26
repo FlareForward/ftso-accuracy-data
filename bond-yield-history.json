@@ -1,5 +1,5 @@
 {
-  "updated_at_unix": 1798248039,
+  "updated_at_unix": 1798251763,
   "identity_address": "0x1FBB55a1877817A0f90cAE60c1ab22FC94f97110",
   "note": "Measured per-reward-epoch bond performance, appended forward. The Flare Systems Explorer retains only the latest epoch, so this log is the record. No projections are stored.",
   "epochs": [
@@ -746,13 +746,13 @@
     },
     {
       "reward_epoch": 461,
-      "observed_at_unix": 1798248039,
+      "observed_at_unix": 1798251763,
       "treasury_wflr_flr": 192.20065337929927,
       "lot_unswept_flr": 0,
       "treasury_delegated_bips_to_us": 10000,
       "self_bond_flr": 8092632,
-      "delegated_stake_flr": 109111386.23883921,
-      "total_stake_flr": 117204018.23883921,
+      "delegated_stake_flr": 105828287.17679837,
+      "total_stake_flr": 113920919.17679837,
       "self_bond_earnings_flr": 2215.0717247625535,
       "staking_rewards_flr": 69118.32848561228,
       "delegation_rewards_flr": 2539.7430555302303,
