@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "derived_from_ftso_accuracy",
-  "generated_at_unix": 1798441895,
+  "generated_at_unix": 1798442508,
   "provider": {
     "name": "Flare Forward",
     "identity_address": "0x1FBB55a1877817A0f90cAE60c1ab22FC94f97110",
@@ -423,8 +423,8 @@
     {
       "reward_epoch": 458,
       "bucket_start_unix": 1796929803,
-      "band_primary_pct": 37.44863671274962,
-      "band_secondary_pct": 98.74039938556068,
+      "band_primary_pct": 31.76,
+      "band_secondary_pct": 95.73,
       "submissions_count": 208320,
       "submissions_total": 208320,
       "uptime_pct": 100
@@ -459,8 +459,8 @@
     {
       "reward_epoch": 462,
       "bucket_start_unix": 1798139084,
-      "band_primary_pct": 27.55,
-      "band_secondary_pct": 95.8,
+      "band_primary_pct": 33.389976958525345,
+      "band_secondary_pct": 98.37893625192012,
       "submissions_count": 208320,
       "submissions_total": 208320,
       "uptime_pct": 100
@@ -468,10 +468,10 @@
     {
       "reward_epoch": 463,
       "bucket_start_unix": 1798441895,
-      "band_primary_pct": 27.55,
-      "band_secondary_pct": 94.09,
-      "submissions_count": 372,
-      "submissions_total": 372,
+      "band_primary_pct": 27.54,
+      "band_secondary_pct": 91.07,
+      "submissions_count": 806,
+      "submissions_total": 806,
       "uptime_pct": 100
     }
   ],
@@ -42028,6 +42028,12 @@
     },
     {
       "ts": 1798441895,
+      "submitting": true,
+      "registered": true,
+      "reward_epoch": 463
+    },
+    {
+      "ts": 1798442508,
       "submitting": true,
       "registered": true,
       "reward_epoch": 463
